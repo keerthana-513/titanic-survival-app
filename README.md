@@ -3,7 +3,7 @@
 An interactive Streamlit web app that estimates the chance a Titanic passenger survived, based on ticket class, sex, age and fare.
 Built for **InternCircle | Data Science & AI | Project 05**.
 
-🔗 **Live app:** https://YOUR-APP-NAME.streamlit.app  *(replace after deploying)*
+🔗 **Live app:**https://titanic-survival-app-uyatd7ywnyef87krtxlj27.streamlit.app/*(replace after deploying)*
 
 ## What it does
 Choose a passenger's details with the selectbox, radio and sliders, press **Predict**, and the app shows the estimated survival probability with a short explanation.
